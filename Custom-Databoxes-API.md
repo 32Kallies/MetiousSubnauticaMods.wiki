@@ -1,4 +1,3 @@
-# CustomDataboxes API
 for creating Custom Databoxes from a **C# mod**.
 ## Setting up your project
 you will need to add a reference to `CustomDataboxes.dll`.
